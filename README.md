@@ -1,6 +1,6 @@
 <div align="center"> 
   
-[Info](https://bully.lurk.me/) ࣪ ִֶָ☾. [Guns.lol](https://guns.lol/sakiyama) ࣪ ִֶָ☾. [Ata](https://trikey.atabook.org/)
+[Info](https://rentry.co/mercifully) ࣪ ִֶָ☾. [Guns.lol](https://guns.lol/sakiyama) ࣪ ִֶָ☾. [Ata](https://trikey.atabook.org/)
 ‎ 
 ‎  
 ‎  
